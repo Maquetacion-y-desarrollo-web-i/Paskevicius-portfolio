@@ -117,14 +117,10 @@ ul {
   background-color: var(--color-terminal-bg);
   font-family: var(--font-mono);
   border-radius: var(--radius-card);
-  padding: .5rem 2rem;
+  padding: 0.5rem 2rem;
   line-height: 1.7;
-  min-width: max-content;
-}
-
-#inicio .terminal p {
   color: var(--color-terminal-text);
-  font-size: .8rem;
+  width: 100%;
 }
 
 .terminal-muted {
@@ -139,7 +135,6 @@ ul {
 .content-terminal {
   padding: 12px 0px;
 }
-
 
 /* =========================
    HEADER
@@ -203,8 +198,6 @@ header .cta-amber:hover {
   background-color: var(--color-amber-text);
   color: var(--color-bg);
 }
-
-
 
 /* =========================
    MAIN / SECTIONS
@@ -278,19 +271,31 @@ section:nth-child(even) {
   white-space: nowrap;
   border-right: 3px solid var(--color-amber);
   min-width: 0;
-  animation: typing 4s steps(20) infinite alternate,
-             blink 0.7s step-end infinite;
+  animation:
+    typing 4s steps(20) infinite alternate,
+    blink 0.7s step-end infinite;
 }
 
 @keyframes typing {
-  0% { width: 0; }
-  50% { width: 100%; }
-  100% { width: 100%; }
+  0% {
+    width: 0;
+  }
+  50% {
+    width: 100%;
+  }
+  100% {
+    width: 100%;
+  }
 }
 
 @keyframes blink {
-  0%, 100% { border-color: var(--color-amber); }
-  50% { border-color: transparent; }
+  0%,
+  100% {
+    border-color: var(--color-amber);
+  }
+  50% {
+    border-color: transparent;
+  }
 }
 
 /* Frase principal de cada seccion, con la fuente display */
@@ -339,14 +344,14 @@ section:nth-child(even) {
   border-radius: var(--radius-card);
   border: 1px solid var(--color-border);
 
-   transition:
+  transition:
     border-color 0.2s var(--easing),
     transform 0.2s var(--easing),
     box-shadow 0.2s var(--easing);
 }
 
 .project-card:hover {
-    border-color: var(--color-amber);
+  border-color: var(--color-amber);
   transform: translateY(-3px);
   box-shadow: 0 10px 24px rgba(23, 20, 15, 0.08);
 }
@@ -447,28 +452,14 @@ section:nth-child(even) {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--color-amber-text);
-  transition: transform 0.2s var(--easing), color 0.2s var(--easing);
+  transition:
+    transform 0.2s var(--easing),
+    color 0.2s var(--easing);
 }
 
 .card-contacto a:hover .card-contacto-action {
   transform: translateX(5px);
   color: var(--color-amber);
-}
-
-/* Terminal de contacto */
-.contact-terminal {
-  grid-column: 2;
-  min-width: 0;
-  width: 100%;
-}
-
-.contact-terminal p {
-  color: var(--color-terminal-text);
-  font-size: 0.8rem;
-}
-
-.terminal-muted {
-  color: var(--color-terminal-muted);
 }
 
 /* =========================
@@ -526,20 +517,18 @@ footer p {
     animation: none;
   }
 
-  .presentacion-image {
+  .presentacion-image img {
     margin: auto;
     max-width: 320px;
   }
 
   .container-projects {
-    display: flex;
-    flex-direction: column;
+    grid-template-columns: 1fr;
   }
 
   #contacto {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
+    display: grid;
+    grid-template-columns: 1fr;
   }
 
   .cards-contacto {
@@ -550,7 +539,7 @@ footer p {
     width: 100%;
   }
 
-  .contact-terminal {
-    width: 100%;
+  .terminal {
+    min-width: 100%;
   }
 }
