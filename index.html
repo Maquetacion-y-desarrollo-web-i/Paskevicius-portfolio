@@ -53,10 +53,10 @@
             alt="Foto de Victorio Paskevicius"
           />
           <div class="terminal">
-            <div class="topbar-terminal terminal-text">
+            <div class="topbar-terminal">
               <p>~/portfolio/sobre-mi</p>
             </div>
-            <div class="content-terminal terminal-text">
+            <div class="content-terminal">
               <p>$ whoami</p>
               <p>victorio_paskevicius: desarrollador de software</p>
 
@@ -78,111 +78,91 @@
 
         <div class="container-projects">
           <!-- PROYECTO 1 -->
-          <div id="project-card-1" class="project-card">
-            <span>A quie esta dirigido</span>
-            <h3>Nombre del proyecto</h3>
-            <!-- Cual era el problema -->
+          <article id="project-card-1" class="project-card">
+            <span>Para cafeterías de barrio</span>
+            <h3>Cafelab: pedidos y stock</h3>
             <div class="project-problem">
-              <span>PROBLEMA</span>
+              <span><strong>PROBLEMA</strong></span>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum
-                assumenda a totam asperiores quia iusto ratione, optio,
-                repudiandae laudantium perspiciatis eius quaerat eligendi
-                mollitia ipsum ducimus consequuntur voluptatum maiores nobis...
+                Los pedidos se anotaban en papelitos y el stock se controlaba a ojo. Cuando
+                se acababa la leche en plena hora pico, nadie se enteraba a tiempo.
               </p>
             </div>
-            <!-- Que se contruyo y porque -->
             <div class="project-explain">
-              <span>¿QUE SE CONTRUYO Y PORQUE?</span>
+              <span><strong>¿QUÉ SE CONSTRUYÓ Y POR QUÉ?</strong></span>
               <p>
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Totam
-                eveniet laudantium id repellat. Eius magnam placeat ea libero
-                eum aliquid, aspernatur perspiciatis recusandae repellendus nisi
-                rerum quibusdam totam ipsam? Magni...
+                Una aplicación web para tomar pedidos desde una tablet y descontar el
+                stock automáticamente. Se eligió una PWA para que funcione desde cualquier
+                celular, sin instalar nada.
               </p>
             </div>
-            <!-- Caracteristicas del proyecto -->
             <ul>
-              <li>lorem ipsum 1...</li>
-              <li>lorem ipsum 2...</li>
-              <li>lorem ipsum 3...</li>
-              <li>lorem ipsum 4...</li>
-              <li>lorem ipsum 5...</li>
+              <li>Carga de pedidos en menos de 3 toques</li>
+              <li>Alerta cuando un insumo baja del mínimo</li>
+              <li>Reportes de ventas por día y por producto</li>
+              <li>Funciona sin conexión y sincroniza al volver la señal</li>
+              <li>React y almacenamiento local con IndexedDB</li>
             </ul>
+            <a class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">Probar demo</a>
+          </article>
 
-            <button class="btn-primary">Probar demo</button>
-          </div>
           <!-- PROYECTO 2 -->
-          <div id="project-card-2" class="project-card">
-            <span>A quie esta dirigido</span>
-            <h3>Nombre del proyecto</h3>
-            <!-- Cual era el problema -->
+          <article id="project-card-2" class="project-card">
+            <span>Para clubes deportivos amateur</span>
+            <h3>Turnera: reservas de canchas</h3>
             <div class="project-problem">
-              <span>PROBLEMA</span>
+              <span><strong>PROBLEMA</strong></span>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum
-                assumenda a totam asperiores quia iusto ratione, optio,
-                repudiandae laudantium perspiciatis eius quaerat eligendi
-                mollitia ipsum ducimus consequuntur voluptatum maiores nobis...
+                Las reservas de canchas se hacían por WhatsApp y era común que dos
+                personas reservaran el mismo horario.
               </p>
             </div>
-            <!-- Que se contruyo y porque -->
             <div class="project-explain">
-              <span>¿QUE SE CONTRUYO Y PORQUE?</span>
+              <span><strong>¿QUÉ SE CONSTRUYÓ Y POR QUÉ?</strong></span>
               <p>
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Totam
-                eveniet laudantium id repellat. Eius magnam placeat ea libero
-                eum aliquid, aspernatur perspiciatis recusandae repellendus nisi
-                rerum quibusdam totam ipsam? Magni...
+                Un sistema de turnos con calendario en línea que bloquea los horarios
+                ocupados. Lo armé para practicar validación de datos y control de
+                concurrencia en el backend.
               </p>
             </div>
-            <!-- Caracteristicas del proyecto -->
             <ul>
-              <li>lorem ipsum 1...</li>
-              <li>lorem ipsum 2...</li>
-              <li>lorem ipsum 3...</li>
-              <li>lorem ipsum 4...</li>
-              <li>lorem ipsum 5...</li>
+              <li>Calendario con horarios libres en tiempo real</li>
+              <li>Confirmación automática por email</li>
+              <li>Panel para el administrador del club</li>
+              <li>Node.js, Express y PostgreSQL</li>
+              <li>Tests de integración para las reservas</li>
             </ul>
+            <a class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">Probar demo</a>
+          </article>
 
-            <button class="btn-primary">Probar demo</button>
-          </div>
           <!-- PROYECTO 3 -->
-          <div id="project-card-3" class="project-card">
-            <span>A quie esta dirigido</span>
-            <h3>Nombre del proyecto</h3>
-            <!-- Cual era el problema -->
+          <article id="project-card-3" class="project-card">
+            <span>Para veterinarias de barrio</span>
+            <h3>Patitas: historia clínica</h3>
             <div class="project-problem">
-              <span>PROBLEMA</span>
+              <span><strong>PROBLEMA</strong></span>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum
-                assumenda a totam asperiores quia iusto ratione, optio,
-                repudiandae laudantium perspiciatis eius quaerat eligendi
-                mollitia ipsum ducimus consequuntur voluptatum maiores nobis...
+                La historia clínica de cada mascota estaba en carpetas de papel, y cuando
+                el paciente cambiaba de veterinario no había forma de compartirla.
               </p>
             </div>
-            <!-- Que se contruyo y porque -->
             <div class="project-explain">
-              <span>¿QUE SE CONTRUYO Y PORQUE?</span>
+              <span><strong>¿QUÉ SE CONSTRUYÓ Y POR QUÉ?</strong></span>
               <p>
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Totam
-                eveniet laudantium id repellat. Eius magnam placeat ea libero
-                eum aliquid, aspernatur perspiciatis recusandae repellendus nisi
-                rerum quibusdam totam ipsam? Magni...
+                Una ficha digital por mascota con vacunas, tratamientos y próximos
+                controles. Se priorizó que cargarla fuera rápido, porque el personal tiene
+                poco tiempo entre consultas.
               </p>
             </div>
-            <!-- Caracteristicas del proyecto -->
             <ul>
-              <li>lorem ipsum 1...</li>
-              <li>lorem ipsum 2...</li>
-              <li>lorem ipsum 3...</li>
-              <li>lorem ipsum 4...</li>
-              <li>lorem ipsum 5...</li>
+              <li>Ficha por mascota con historial de vacunas</li>
+              <li>Recordatorios automáticos de próxima dosis</li>
+              <li>Búsqueda por nombre del dueño o chip</li>
+              <li>Exportación de la historia en PDF</li>
+              <li>Vue, Node.js y SQLite</li>
             </ul>
-
-            <button class="btn-primary">Probar demo</button>
-          </div>
-        </div>
+            <a class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">Ver demo</a>
+          </article>
       </section>
       <!-- CONTACTO -->
       <section id="contacto">

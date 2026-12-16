@@ -123,6 +123,10 @@ ul {
   width: 100%;
 }
 
+.terminal p {
+  overflow-wrap: anywhere;
+}
+
 .terminal-muted {
   color: var(--color-terminal-muted);
 }
